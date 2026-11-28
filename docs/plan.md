@@ -93,7 +93,7 @@ New copy (agents use these exact strings unless a decision above changes them):
 
 | Slot | Copy |
 |------|------|
-| index `<title>` | Arthur Baldosano Jr. \| Technical SEO Specialist & Systems & Data Analyst \| Philippines |
+| index `<title>` | Arthur Baldosano Jr. \| Technical SEO Specialist (shortened 2026-11-29 to 47 characters for the SEO audit, see steps.md C-16) |
 | index meta description | Technical SEO specialist and Systems & Data Analyst in Palawan, Philippines. SEO audits, GA4 and GTM tracking, schema markup, and custom-built web systems. |
 | Hero eyebrow | Technical SEO · Systems & Data Analyst · Puerto Princesa, Palawan |
 | Hero description | I audit and fix what keeps sites from being found, then analyze and design the systems behind them. From GA4 tracking and schema markup to a constraint-programming scheduler for a university, I take work from analysis to a live build. |

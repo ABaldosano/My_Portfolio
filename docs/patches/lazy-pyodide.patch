@@ -1,0 +1,44 @@
+--- a/assets/js/compiler.js
++++ b/assets/js/compiler.js
+@@ -213,13 +213,34 @@
+     return pyodideLoading;
+   }
+ 
+-  initPyodide().catch((err) => {
+-    setStatus('failed to load', false);
+-    outputEl.appendChild(Object.assign(document.createElement('span'), {
+-      className: 'py-stderr',
+-      textContent: `[compiler] ${err.message || err}`
+-    }));
+-  });
++  // Lazy start: the Pyodide runtime (several MB) is fetched only when the
++  // editor is near the viewport, focused, or after an idle fallback delay,
++  // so first load and Total Blocking Time are not paid by every visitor.
++  function startPyodide() {
++    if (startPyodide.started) return;
++    startPyodide.started = true;
++    initPyodide().catch((err) => {
++      setStatus('failed to load', false);
++      outputEl.appendChild(Object.assign(document.createElement('span'), {
++        className: 'py-stderr',
++        textContent: `[compiler] ${err.message || err}`
++      }));
++    });
++  }
++
++  inputEl.addEventListener('focus', startPyodide, { once: true });
++  if ('IntersectionObserver' in window) {
++    const lazyObserver = new IntersectionObserver((entries) => {
++      if (entries.some((entry) => entry.isIntersecting)) {
++        lazyObserver.disconnect();
++        startPyodide();
++      }
++    }, { rootMargin: '300px' });
++    lazyObserver.observe(inputEl);
++  } else {
++    startPyodide();
++  }
++  setTimeout(startPyodide, 15000);
+ 
+   function clearOutput() {
+     outputEl.textContent = '';

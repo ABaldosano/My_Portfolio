@@ -422,8 +422,7 @@ nav.header-hidden {
   font-size: 1.02rem;
   line-height: 1.8; 
   margin-bottom: 32px;
-  opacity: 0; 
-  animation: fadeUp 0.7s ease 0.3s forwards;
+  animation: riseIn 0.7s ease 0.3s both;
 }
 .hero-badges {
   display: flex; 
@@ -1388,6 +1387,10 @@ footer p {
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(16px); }
   to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes riseIn {
+  from { transform: translateY(16px); }
+  to   { transform: translateY(0); }
 }
 @keyframes fadeIn { 
   from { opacity: 0; } 

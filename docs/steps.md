@@ -25,6 +25,15 @@ Read `docs/plan.md` first. It holds the decisions (D-1 to D-7), the exact copy, 
 - [x] D-02 README
 - [x] D-03 final sweep
 
+### Phase E: SEO audit fixes (2026-11-29, see docs/seo-fixes-plan.md)
+- [x] E-01 contact.html: page heading promoted to H1
+- [x] E-02 Five titles shortened to 60 characters or less (index, certifications, contact, featured, projects)
+- [x] E-03 Five meta descriptions shortened to 155 characters or less (articles, certifications, contact, projects, research)
+- [x] E-04 global.css: hero paragraph no longer starts at opacity 0 (LCP)
+- [ ] E-05 Owner: apply docs/patches/lazy-pyodide.patch (compiler.js is protected, so the agent did not edit it)
+- [ ] E-06 Owner: check the Zenodo PDF link on research.html (`curl -I`), then apply the prepared fix if it is not 200
+- [ ] E-07 Owner: push, wait for deploy, re-run Screaming Frog, Lighthouse and PageSpeed, record the new numbers (do not edit the dated audit report)
+
 ## Agent rules (paste this block at the top of every prompt)
 
 ```
@@ -69,6 +78,11 @@ Corrections (2026-11-24, made after A-01 to C-01 were run; they override anythin
 - C-13 (2026-11-25): `capstone-event-3` is a new landscape photo (2048x1365) shown large and centered above The Team (`.case-gallery.single`, max-width 860px, centered). The owner converts it to WebP and deletes the JPG. Do not change this layout.
 - C-14 (2026-11-26): schema.org validator warnings fixed in index.html: Person `availableLanguage` replaced by `knowsLanguage` ["en","fil"], and ServiceChannel `serviceType` replaced by `name`. Already edited. Do not reintroduce them.
 - C-15 (2026-11-26): removed a duplicate `knowsLanguage` key in index.html Person JSON-LD (the Language objects version stays). All JSON-LD blocks in all pages were scanned for duplicate keys. Do not add a second knowsLanguage.
+- C-16 (2026-11-29): SEO audit fixes. `<title>` and meta description lengths changed on index, articles, certifications, contact, featured, projects, research (all titles <= 60, all metas <= 155). The index title in plan.md is now "Arthur Baldosano Jr. | Technical SEO Specialist". Do not lengthen them again.
+- C-17 (2026-11-29): pages/contact.html heading is now `<h1 class="contact-page-title">` (was h2). Every page has exactly one H1. Do not demote it.
+- C-18 (2026-11-29): `.hero-desc` in global.css no longer sets `opacity: 0`. It uses `animation: riseIn 0.7s ease 0.3s both` (transform only) so the hero paragraph can paint immediately for LCP. `@keyframes riseIn` sits before `@keyframes fadeIn`. Do not restore the opacity fade on `.hero-desc`.
+- C-19 (2026-11-29): compiler.js was NOT edited (rule 8). Lazy Pyodide loading is a patch file: `docs/patches/lazy-pyodide.patch`. Owner applies it with `git apply --ignore-whitespace docs\patches\lazy-pyodide.patch`. initPyodide() is memoized, so Run still works if the user clicks before the timer.
+- C-20 (2026-11-29): research.html Zenodo cards use two different record IDs (DOI 20751867 vs PDF link 20725146). Unverified, left unchanged. See docs/seo-fixes-plan.md section 5.
 - C-7 (2026-11-24, later): H-2, H-2b, H-3, H-4 were ticked by mistake and are reopened. The images are still missing. New steps A-05 (event gallery) and A-06 (og:image size) run only after H-4 is done.
 - D-3: Jestone Jaranilla and VJ Diamante are named as co-programmers; all 13 authors from the Zenodo citation are listed.
 - D-6: project title follows the published paper (Teaching Load Assignment and Management System).
@@ -262,3 +276,7 @@ Run these single searches and fix any hit:
 5. Open each JSON-LD block count: confirm 16 certifications items, 15 project items, 16 skills items.
 6. `og:image:width` is 1200 and `og:image:height` is 630 on all six pages.
 Then tick all boxes in the status board and return the final `repository.zip`.
+
+## HANDOFF (2026-11-29)
+
+Done: E-01 to E-04 (see status board). Next: owner does E-05 to E-07 from docs/seo-fixes-plan.md. Nothing half-edited.
