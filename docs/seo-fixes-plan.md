@@ -10,8 +10,8 @@ Source: arthurr-seo-audit-report (Screaming Frog 25.2, PageSpeed mobile) of http
 | 2 | 5 titles over 60 characters | index 47, certifications 54, contact 55, featured 44, projects 56 | Done |
 | 3 | 5 meta descriptions over 155 | articles 140, certifications 141, contact 150, projects 146, research 153 | Done |
 | 4 | LCP is the hero paragraph, delayed by an opacity 0 fade | `.hero-desc` uses a transform-only `riseIn` animation | Done |
-| 5 | 6.8 MB page weight, TBT 6,790 ms (Pyodide loads eagerly) | `docs/patches/lazy-pyodide.patch` | Owner applies |
-| 6 | External PDF link may 404 | Check, then fix if needed (section 5) | Owner checks |
+| 5 | 6.8 MB page weight, TBT 6,790 ms (Pyodide loads eagerly) | `docs/patches/lazy-pyodide.patch` | Done |
+| 6 | External PDF link may 404 | Check, then fix if needed (section 5) | Done (PDF was 404, now DOI link) |
 
 ## 2. Files changed by the agent
 
@@ -44,12 +44,12 @@ If the result is not 200, point "Download PDF" to `https://doi.org/10.5281/zenod
 
 | Metric | Before | After |
 |--------|--------|-------|
-| H1 missing | 1 page | |
-| Titles over 60 | 5 | |
-| Metas over 155 | 5 | |
-| Page weight (mobile) | 6.8 MB | |
-| TBT (mobile) | 6,790 ms | |
-| LCP element | hero paragraph | |
+| H1 missing | 1 page | 0 pages (Screaming Frog) |
+| Titles over 60 | 5 | 0 (Screaming Frog) |
+| Metas over 155 | 5 | 0 (Screaming Frog) |
+| Page weight (mobile) | 6.8 MB | total not measured (Lighthouse total byte weight not captured). Visible parts: 1st party 267 KiB, Google Tag Manager 298 KiB, Google Fonts 112 KiB. No Pyodide request in the dependency tree |
+| TBT (mobile) | 6,790 ms | 50 ms (PageSpeed mobile, 2026-11-29 3:13 PM) |
+| LCP element | hero paragraph | hero paragraph (`p.hero-desc`), LCP 3.3 s, element render delay 1,410 ms, TTFB 10 ms |
 
 
 ## Universal Prompt
