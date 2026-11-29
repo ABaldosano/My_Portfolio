@@ -48,8 +48,8 @@ If the result is not 200, point "Download PDF" to `https://doi.org/10.5281/zenod
 | Titles over 60 | 5 | 0 (Screaming Frog) |
 | Metas over 155 | 5 | 0 (Screaming Frog) |
 | Page weight (mobile) | 6.8 MB | total not measured (Lighthouse total byte weight not captured). Visible parts: 1st party 267 KiB, Google Tag Manager 298 KiB, Google Fonts 112 KiB. No Pyodide request in the dependency tree |
-| TBT (mobile) | 6,790 ms | 50 ms (PageSpeed mobile, 2026-11-29 3:13 PM) |
-| LCP element | hero paragraph | hero paragraph (`p.hero-desc`), LCP 3.3 s, element render delay 1,410 ms, TTFB 10 ms |
+| TBT (mobile) | 6,790 ms | 80 ms (PageSpeed mobile, 2026-11-29 3:19 PM, latest zip) |
+| LCP element | hero paragraph | hero paragraph (`p.hero-desc`). LCP 0.9 s (was 3.3 s on the earlier run of the wrong repo). LCP breakdown as shown: TTFB 10 ms, element render delay 1,480 ms |
 
 
 ## Universal Prompt
