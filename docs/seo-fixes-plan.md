@@ -12,6 +12,8 @@ Source: arthurr-seo-audit-report (Screaming Frog 25.2, PageSpeed mobile) of http
 | 4 | LCP is the hero paragraph, delayed by an opacity 0 fade | `.hero-desc` uses a transform-only `riseIn` animation | Done |
 | 5 | 6.8 MB page weight, TBT 6,790 ms (Pyodide loads eagerly) | `docs/patches/lazy-pyodide.patch` | Done |
 | 6 | External PDF link may 404 | Check, then fix if needed (section 5) | Done (PDF was 404, now DOI link) |
+| 7 | Chat toggle button has no accessible name (Accessibility 95, Agentic 1/2) | `aria-label` added in index.html | Done, verify |
+| 8 | Cover images larger than displayed (est 136 KiB) | neuralgrid.webp and atlas-cover.webp resized to 1214x910 (about 33 KiB saved together) | Done, verify |
 
 ## 2. Files changed by the agent
 
