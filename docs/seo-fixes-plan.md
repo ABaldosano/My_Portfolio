@@ -12,8 +12,8 @@ Source: arthurr-seo-audit-report (Screaming Frog 25.2, PageSpeed mobile) of http
 | 4 | LCP is the hero paragraph, delayed by an opacity 0 fade | `.hero-desc` uses a transform-only `riseIn` animation | Done |
 | 5 | 6.8 MB page weight, TBT 6,790 ms (Pyodide loads eagerly) | `docs/patches/lazy-pyodide.patch` | Done |
 | 6 | External PDF link may 404 | Check, then fix if needed (section 5) | Done (PDF was 404, now DOI link) |
-| 7 | Chat toggle button has no accessible name (Accessibility 95, Agentic 1/2) | `aria-label` added in index.html | Done, verify |
-| 8 | Cover images larger than displayed (est 136 KiB) | neuralgrid.webp and atlas-cover.webp resized to 1214x910 (about 33 KiB saved together) | Done, verify |
+| 7 | Chat toggle button has no accessible name (Accessibility 95, Agentic 1/2) | `aria-label` added in index.html | Done, verified: Accessibility 100, Agentic Browsing 2/2 |
+| 8 | Cover images larger than displayed (est 136 KiB) | neuralgrid.webp and atlas-cover.webp resized to 1214x910 (about 33 KiB saved together) | Done, verified: image delivery savings 136 KiB to 102 KiB |
 
 ## 2. Files changed by the agent
 
@@ -50,8 +50,8 @@ If the result is not 200, point "Download PDF" to `https://doi.org/10.5281/zenod
 | Titles over 60 | 5 | 0 (Screaming Frog) |
 | Metas over 155 | 5 | 0 (Screaming Frog) |
 | Page weight (mobile) | 6.8 MB | total not measured (Lighthouse total byte weight not captured). Visible parts: 1st party 267 KiB, Google Tag Manager 298 KiB, Google Fonts 112 KiB. No Pyodide request in the dependency tree |
-| TBT (mobile) | 6,790 ms | 80 ms (PageSpeed mobile, 2026-11-29 3:19 PM, latest zip) |
-| LCP element | hero paragraph | hero paragraph (`p.hero-desc`). LCP 0.9 s (was 3.3 s on the earlier run of the wrong repo). LCP breakdown as shown: TTFB 10 ms, element render delay 1,480 ms |
+| TBT (mobile) | 6,790 ms | 40 ms (PageSpeed mobile, 3:28 PM, after C-22 fixes; earlier runs 30 to 80 ms) |
+| LCP element | hero paragraph | hero paragraph (`p.hero-desc`). LCP 3.2 s at 3:28 PM; it varied between runs (0.9 s at 3:19 PM, 3.2 to 3.3 s at other times), so treat the 0.9 s run as an outlier. Breakdown seen: TTFB 10 ms, element render delay about 1,400 to 1,500 ms |
 
 
 ## Universal Prompt
