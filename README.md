@@ -22,7 +22,7 @@
 
 ## What Is This?
 
-This is the personal portfolio of **Arthur Baldosano Jr.**, a Technical SEO Specialist and Systems & Data Analyst, and a third-year Information Technology student at Palawan State University (PSU) specializing in Data Analytics and E-Commerce. The portfolio documents real, shipped projects: custom web systems, AI-powered academic tools, e-commerce platforms, and freelance deliverables. All built from scratch, none from templates.
+This is the personal portfolio of **Arthur Baldosano Jr.**, a Technical SEO Specialist and Systems & Data Analyst, and a third-year Information Technology student at Palawan State University (PSU) specializing in Data and Systems Analytics, and Technical SEO. The portfolio documents real, shipped projects: custom web systems, AI-powered academic tools, e-commerce platforms, and independent web builds. All built from scratch, none from templates.
 
 ---
 
@@ -48,14 +48,14 @@ Arthur is a technical SEO specialist and systems and data analyst based in Puert
 | Stat | Value |
 |------|-------|
 | Projects | 15 |
-| Freelance Builds | 3 |
+| Independent Builds | 3 |
 | Certifications | 16 |
 
 ---
 
 ## Projects
 
-Projects are organized into three groups: **Top Live Projects**, **Freelancing Projects**, and **For Fun Projects**.
+Projects are organized into three groups: **Top Live Projects**, **Independent Web Projects**, and **For Fun Projects**.
 
 ### Top Live Projects
 
@@ -81,7 +81,7 @@ This site. A full-stack build with a custom AI chatbot using serverless LLM inte
 ---
 
 **04 · NeuralGrid** · *Live Project*
-A fully browser-based handwritten digit recognizer powered by a neural network trained from scratch in vanilla JavaScript, with a live pseudo-3D visualization of every activation.
+A fully browser-based character recognizer for digits 0-9 and letters A-Z powered by a neural network trained from scratch in vanilla JavaScript, with a live pseudo-3D visualization of every activation.
 `JavaScript` `Neural Network` `Canvas`
 [View Project](https://abaldosano.github.io/NeuralGridEngine/)
 
@@ -129,25 +129,25 @@ The direct predecessor to IARMS. Built as a foundational school project explorin
 
 ---
 
-### Freelancing Projects
+### Independent Web Projects
 
-**11 · Class and School Website** · *Freelance · Paid*
-Complete class and school website delivered for a paying client using Google Sites. Covers all required content areas with clear navigation, organized layout, and a professional finish suited for an academic audience.
-`Freelance` `Google Sites` `Paid`
+**11 · Class and School Website** · *Independent Build*
+Complete class and school website built with Google Sites. Covers all required content areas with clear navigation, organized layout, and a professional finish suited for an academic audience.
+`Independent` `Google Sites`
 [Visit Site](https://sites.google.com/view/helenbaldosano-schoolandclass?usp=sharing)
 
 ---
 
-**12 · Product Discovery Website Format 1** · *Freelance*
-Client-facing product discovery layout built as a freelance deliverable. Format 1 explores a structured editorial approach to product presentation, designed for clarity, ease of browsing, and clean visual hierarchy.
-`HTML` `CSS` `JavaScript` `Freelance`
+**12 · Product Discovery Website Format 1** · *Independent Build*
+Product discovery layout built as an independent web project. Format 1 explores a structured editorial approach to product presentation, designed for clarity, ease of browsing, and clean visual hierarchy.
+`HTML` `CSS` `JavaScript` `Independent`
 [View Project](https://abaldosano.github.io/productdiscoveryformat1/)
 
 ---
 
-**13 · Product Discovery Website Format 2** · *Freelance*
-Second iteration of the product discovery web format, exploring an alternative visual and structural direction. Format 2 refines layout density, browsing flow, and interaction patterns as a comparative freelance study.
-`HTML` `CSS` `JavaScript` `Freelance`
+**13 · Product Discovery Website Format 2** · *Independent Build*
+Second iteration of the product discovery web format, exploring an alternative visual and structural direction. Format 2 refines layout density, browsing flow, and interaction patterns as a comparative design study.
+`HTML` `CSS` `JavaScript` `Independent`
 [View Project](https://abaldosano.github.io/productdiscoveryformat2/)
 
 ---

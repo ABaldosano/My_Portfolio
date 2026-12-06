@@ -194,7 +194,7 @@ const TERMINAL_KNOWLEDGE = {
   bio: `Arthur Baldosano Jr. (also goes by Arthur Baldosano) is a technical SEO
 specialist and systems and data analyst based in Puerto Princesa, Palawan,
 Philippines. He is a third-year BSIT student at Palawan State University
-specializing in Data Analytics and E-Commerce. Everything he builds is custom.
+specializing in Data and Systems Analytics, and Technical SEO. Everything he builds is custom.
 No templates, no page builders. He is open to freelance work, remote,
 worldwide.`,
 
@@ -251,9 +251,9 @@ AI-integrated tools
       https://www.crypstockdash.page.gd/
 [9]  Product Sort Simulator (C# school project, ported to web June 2026)
 [10] Buzy Reviewer, study tools project and precursor to IARMS
-[11] Class and School Website, paid client build on Google Sites
-[12] Product Discovery Website Format 1, freelance build
-[13] Product Discovery Website Format 2, freelance build
+[11] Class and School Website, independent build on Google Sites
+[12] Product Discovery Website Format 1, independent build
+[13] Product Discovery Website Format 2, independent build
 [14] Cyberpunk 2077 Themed Landing Page
 [15] Death Stranding Themed Landing Page
 ->   Full list: pages/projects.html`,
