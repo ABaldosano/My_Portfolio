@@ -194,7 +194,7 @@ const TERMINAL_KNOWLEDGE = {
   bio: `Arthur Baldosano Jr. (also goes by Arthur Baldosano) is a Business Analyst and
 technical SEO specialist based in Puerto Princesa, Palawan,
 Philippines. He is a third-year BSIT student at Palawan State University
-specializing in Data and Systems Analytics, and Technical SEO. Everything he builds is custom.
+focusing on business analysis and technical SEO. Everything he builds is custom.
 No templates, no page builders. He is open to freelance work, remote,
 worldwide.`,
 

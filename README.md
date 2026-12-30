@@ -22,7 +22,7 @@
 
 ## What Is This?
 
-This is the personal portfolio of **Arthur Baldosano Jr.**, a Business Analyst and Technical SEO Specialist, and a third-year Information Technology student at Palawan State University (PSU) specializing in Data and Systems Analytics, and Technical SEO. The portfolio documents real, shipped projects: custom web systems, AI-powered academic tools, e-commerce platforms, and independent web builds. All built from scratch, none from templates.
+This is the personal portfolio of **Arthur Baldosano Jr.**, a Business Analyst and Technical SEO Specialist, and a third-year Information Technology student at Palawan State University (PSU) focusing on business analysis and technical SEO. The portfolio documents real, shipped projects: custom web systems, AI-powered academic tools, e-commerce platforms, and independent web builds. All built from scratch, none from templates.
 
 ---
 
