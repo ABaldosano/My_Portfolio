@@ -4,7 +4,7 @@
 
 # Arthur Baldosano Jr.
 
-**Technical SEO · Systems & Data Analyst · Puerto Princesa, Palawan**
+**Business Analyst · Technical SEO · Puerto Princesa, Palawan**
 
 *Technical SEO audits, GA4 and GTM tracking, and custom web systems, AI-powered academic tools, and e-commerce platforms built from scratch. No templates.*
 
@@ -22,13 +22,13 @@
 
 ## What Is This?
 
-This is the personal portfolio of **Arthur Baldosano Jr.**, a Technical SEO Specialist and Systems & Data Analyst, and a third-year Information Technology student at Palawan State University (PSU) specializing in Data and Systems Analytics, and Technical SEO. The portfolio documents real, shipped projects: custom web systems, AI-powered academic tools, e-commerce platforms, and independent web builds. All built from scratch, none from templates.
+This is the personal portfolio of **Arthur Baldosano Jr.**, a Business Analyst and Technical SEO Specialist, and a third-year Information Technology student at Palawan State University (PSU) specializing in Data and Systems Analytics, and Technical SEO. The portfolio documents real, shipped projects: custom web systems, AI-powered academic tools, e-commerce platforms, and independent web builds. All built from scratch, none from templates.
 
 ---
 
 ## About
 
-Arthur is a technical SEO specialist and systems and data analyst based in Puerto Princesa, Palawan, Philippines. He works in two lanes. Technical SEO: site audits, GA4 and Google Tag Manager tracking, schema markup (JSON-LD), Google Search Console, on-page SEO, and landing pages. Systems and data analysis: breaking down requirements, designing the system, and directing that design into full-stack web applications, e-commerce platforms, and academic systems. Open to freelance work, remote, worldwide.
+Arthur is a Business Analyst and technical SEO specialist based in Puerto Princesa, Palawan, Philippines. He works in two lanes. Technical SEO: site audits, GA4 and Google Tag Manager tracking, schema markup (JSON-LD), Google Search Console, on-page SEO, and landing pages. Business analysis: breaking down requirements, designing the system, and directing that design into full-stack web applications, e-commerce platforms, and academic systems. Open to freelance work, remote, worldwide.
 
 **Skills & Expertise**
 
@@ -310,7 +310,7 @@ The underlying HTML/CSS/JS structure is independently developed by **Arthur Bald
 
 <div align="center">
 
-**Arthur Baldosano Jr.** · Technical SEO · Systems & Data Analyst · Puerto Princesa, Palawan 🇵🇭
+**Arthur Baldosano Jr.** · Business Analyst · Technical SEO · Puerto Princesa, Palawan 🇵🇭
 
 © 2026 · Designed and Built by Arthur Baldosano Jr.
 
